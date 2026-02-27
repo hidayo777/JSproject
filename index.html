@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Land Client Manager</title>
+</head>
+<body>
+    <header>
+    <nav>
+    <div class="header-left">
+        <img src="./MASTANGRAPHIC_Author_Portfolio___Freepik-removebg-preview.png" alt="logo" width="40px">
+        <span>Land Client Manager</span>
+    </div>
+    <div class="links">
+        <a href="#hero">home</a>
+        <a href="#form-section">clients</a>
+        <a href="#contact">contact</a>
+    </div>
+    </nav>
+</header>
+<section id="hero">
+    <div class="hero-content">
+        <h1>Find Your Dream Land</h1>
+        <p>Manage your clients and properties easily in one place</p>
+        <button onclick="scrollToForm()">Get Started</button>
+    </div>
+</section>
+<section class="stats-section">
+    <div class="stats-text">
+        <h2>For over 30 years, LandLink has been the trusted brand for Commercial Real Estate</h2>
+    </div>
+
+    <div class="stats-boxes">
+        <div>
+            <h3>300K+</h3>
+            <p>Active Listings</p>
+        </div>
+        <div>
+            <h3>13M+</h3>
+            <p>Monthly Visitors</p>
+        </div>
+        <div>
+            <h3>$380B+</h3>
+            <p>In Transaction Value</p>
+        </div>
+    </div>
+   <div class="logo-slider">
+    <h2>Companies actively searching on LandLink</h2>
+    <div class="logo-track">
+        <img src="https://www.loopnet.com/modules/home/content/images/consumertrust/allstate.png?v=ac7ca792a9e7c4bc78c286bf9d9a6f41">
+        <img src="https://www.loopnet.com/modules/home/content/images/consumertrust/statefarm.png?v=f7ed094bf311e33cb92ab8a3ee7399fa">
+        <img src="https://www.loopnet.com/modules/home/content/images/consumertrust/akridge.png?v=c85690c7df70f63a1105337c100000b1">
+        <img src="https://www.loopnet.com/modules/home/content/images/consumertrust/ares.png?v=c12ea347d756841ea703038acd9c1462">
+        <img src="https://www.loopnet.com/modules/home/content/images/consumertrust/cortland.png?v=8fe1a9aacf3a898762f4d091e32c128f">
+        <img src="https://www.loopnet.com/modules/home/content/images/consumertrust/ibm.png?v=9336e8723e2f2f1028454243a1ff3791https://logo.clearbit.com/starbucks.com">
+        <img src="https://www.loopnet.com/modules/home/content/images/consumertrust/amazon.png?v=f28bece84326c00dcaa1d837f4f2f63f">
+    </div>
+</div>
+</section>
+<main>
+
+<!-- FORM SECTION -->
+<div id="form-section">
+    <h2>Add & Edit Client</h2>
+
+    <div class="form-group">
+        <label>Name</label>
+        <input type="text" id="name">
+        <div class="error" id="nameError"></div>
+    </div>
+
+    <div class="form-group">
+        <label>Phone</label>
+        <input type="text" id="phone">
+        <div class="error" id="phoneError"></div>
+    </div>
+
+    <div class="form-group">
+        <label>Location</label>
+        <input type="text" id="location">
+    </div>
+
+    <div class="form-group">
+        <label>Land Size (m²)</label>
+        <input type="number" id="size">
+    </div>
+
+    <div class="form-group">
+        <label>Price ($)</label>
+        <input type="number" id="price">
+        <div class="error" id="priceError"></div>
+    </div>
+
+    <div class="form-group">
+        <label>Status</label>
+        <select id="status">
+            <option value="Available">Available</option>
+            <option value="Sold">Sold</option>
+        </select>
+    </div>
+
+    <button class="btn-primary" onclick="addClient()">
+        <i class="fa-solid fa-floppy-disk"></i> Save Client
+    </button>
+</div>
+
+<!-- client display -->
+<div class="client-section">
+    <div class="client-header">
+    <h2>Clients List</h2>
+    <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchClient()">
+</div>
+    <div id="clientList">
+    </div>
+</div>
+
+<div id="contact">
+  <section class="container-form">
+                 <h2>Get in Touch</h2>
+    
+              <div class="content-wrapper">
+        <div class="form-side">
+            <textarea placeholder="Enter Message"></textarea>
+            <div class="row">
+                <input type="text" placeholder="Enter your name">
+                <input  type="email" placeholder="Email">
+            </div>
+            <input type="text" placeholder="Enter Subject">
+            <button class="send-btn">SEND</button>
+        </div>
+
+        <div class="info-side">
+            <div class="info-item">
+                <i class="fa-solid fa-house"></i>
+                <div>
+                    <p class="title">
+                      <img src="home (1).png" alt="" width="25px" height="25px">  mogadisho, somalia.</p>
+                    <p class="sub-text">land link, AH 23451</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fa-solid fa-tablet-screen-button"></i>
+                <div>
+                    <p class="title">
+                        <img src="phone-call.png" alt="" width="25px" height="25px">  +252 615 236554</p>
+                    <p class="sub-text">Mon to Fri 9am to 6pm</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+              </div>
+
+</main>
+
+<!-- FOOTER OUTSIDE MAIN -->
+<footer class="footer">
+
+    <!-- top -->
+    <div class="footer-top">
+        <p>If you prefer, you can contact us directly via WhatsApp!</p>
+        <button>Talk to a Property Expert</button>
+    </div>
+
+    <!-- grid -->
+    <div class="footer-grid">
+
+        <div>
+            <h2>LANDLINK</h2>
+            <p>Real Estate Solutions</p>
+        </div>
+
+        <div>
+            <h4>Services</h4>
+            <ul>
+                <li>Buy Land</li>
+                <li>Sell Property</li>
+                <li>Property Management</li>
+                <li>Construction</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>About</h4>
+            <ul>
+                <li>Company</li>
+                <li>Team</li>
+                <li>Careers</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Support</h4>
+            <ul>
+                <li>Help Center</li>
+                <li>Privacy Policy</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- bottom -->
+    <div class="bottom">
+        <div>© 2026 LandLink - All rights reserved</div>
+
+        <div class="social">
+            Follow us:
+            <span>f</span>
+            <span>in</span>
+            <span>ig</span>
+        </div>
+    </div>
+
+</footer>
+
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
